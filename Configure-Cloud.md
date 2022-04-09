@@ -1,0 +1,1 @@
+1. [Configure static IP address.](https://linuxize.com/post/how-to-configure-static-ip-address-on-ubuntu-20-04/)
